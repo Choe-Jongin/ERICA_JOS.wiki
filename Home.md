@@ -1,6 +1,6 @@
 # Welcome to the JOS
-![](https://avatars1.githubusercontent.com/u/55247091?s=460&v=4)
-
+![](https://avatars1.githubusercontent.com/u/55247091?s=460&v=4)  
+**JOS is not Operating System**  
 JOS는 linux터미널 환경에서 텍스트 기반의 GUI환경을 사용 할 수 있게 해주는 프로그램 과 GCC컴파일러로 pesudo GUI 코딩이 가능하게 라이브러리를 제공하는걸 목표로 하고 있습니다.
 ## 목차
 1. 명명법  
